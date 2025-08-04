@@ -1,0 +1,643 @@
+/* General Reset */
+body, h1, p, a, button {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+body {
+  background-color: white;
+}
+
+/* General Header Styling */
+/* General Header Styling */
+.navbar {
+  font-family: Arial, sans-serif;
+  border-bottom: 1px solid #ccc;
+}
+
+/* Top bar for Store Locator and Help */
+.top-bar {
+  display: flex; /* Makes the container a flexbox */
+  justify-content: space-between; /* Positions items on the far left and right */
+  align-items: center; /* Vertically aligns items */
+  padding: 10px 20px; /* Adds padding around the bar */
+  background-color: #f9f9f9; /* Optional: Background color */
+  border-bottom: 1px solid #ddd; /* Optional: Adds a bottom border for separation */
+}
+
+.left-links {
+  display: flex; /* Positions "Store Locator" and "Help" horizontally */
+  gap: 15px; /* Space between links */
+}
+
+.top-link {
+  text-decoration: none; /* Removes underline from links */
+  color: black; /* Default text color */
+  font-size: 14px; /* Adjusts font size */
+}
+
+.language-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-btn {
+  background-color: transparent;
+  border: none;
+  font-size: 14px;
+  color: black;
+  cursor: pointer;
+  padding: 5px 10px;
+}
+
+.dropdown-btn:hover {
+  color: #0073e6; /* Optional: Changes color on hover */
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  right: 0; /* Aligns dropdown to the button */
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow */
+  z-index: 1000; /* Ensures it stays above other elements */
+  border-radius: 4px;
+}
+
+.dropdown-content a {
+  color: black;
+  text-decoration: none;
+  padding: 8px 12px;
+  display: block;
+  font-size: 14px;
+}
+
+.dropdown-content a:hover {
+  background-color: #f0f0f0; /* Highlight option on hover */
+}
+
+.language-dropdown:hover .dropdown-content {
+  display: block; /* Shows dropdown on hover */
+}
+.floating-icon {
+  position: fixed; /* Keeps the icon fixed on the page */
+  bottom: 20px; /* Distance from the bottom of the viewport */
+  right: 20px; /* Distance from the right of the viewport */
+  background-color: #f1f1f1; /* Optional: Background for visibility */
+  border-radius: 50%; /* Makes the container circular */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2); /* Adds a subtle shadow */
+  padding: 10px; /* Space around the icon */
+  z-index: 1000; /* Ensures it appears above other elements */
+}
+
+.floating-icon img {
+  width: 40px; /* Adjust the icon size */
+  height: 40px;
+  cursor: pointer; /* Changes cursor to pointer on hover */
+}
+
+
+.header-social {
+  display: flex; /* Positions social icons horizontally */
+  gap: 10px; /* Space between social icons */
+}
+
+.header-social a {
+  color: black; /* Social icon color */
+  font-size: 16px; /* Adjust size of icons */
+  text-decoration: none; /* Removes underline */
+}
+
+.header-social a:hover {
+  color: #0073e6; /* Optional: Changes color on hover */
+}
+
+/* Main Navigation */
+.main-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 20px;
+  background-color: white;
+}
+
+.logo-image {
+  height: 50px;
+}
+
+.nav-links {
+  display: flex;
+  justify-content: left;
+  gap: 25px; /* Space between the links */
+margin-left: -600px;
+}
+
+.nav-links a {
+  text-decoration: none; /* Remove default underline */
+  color: black; /* Default text color */
+  position: relative; /* Needed for the ::after pseudo-element */
+  font-size: 15px; /* Adjust font size */
+ 
+}
+
+.nav-links a::after {
+  content: ""; /* Creates the underline */
+  position: absolute;
+  bottom: -15px; 
+  left: 0;
+  width: 0%; 
+  height: 1px; 
+  background-color: black; 
+  transition: width 0.3s ease-in-out;
+}
+
+.nav-links a:hover::after {
+  width: 100%; 
+}
+.nav-icons {
+  display: flex; /* Ensures the image stays in line if multiple items exist */
+  align-items: center; /* Vertically centers the image */
+  justify-content: flex-end; /* Aligns the image to the right */
+  gap: 15px; /* Adjusts spacing if multiple items are added */
+}
+
+/* Hero Section */
+.hero-section {
+  height: 100vh;
+  background-image: url('s1.jpg'); /* Path to your first uploaded image */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  color: white;
+}
+
+.hero-section h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.cta-button {
+  background-color: white;
+  color: #b30000;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-weight: bold;
+  border-radius: 5px;
+}
+.sale-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 35px;
+    background-color: #f8f8f8;
+}
+
+.product-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding:35px;
+    width: 250px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.product-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.product-details {
+    padding: 15px;
+}
+
+.product-title {
+    font-weight: bold;
+    font-size: 16px;
+    margin: 10px 0 5px;
+}
+
+.product-color {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.product-price {
+    font-size: 16px;
+    color: #e60000;
+    font-weight: bold;
+}
+
+.product-price del {
+    font-size: 14px;
+    color: #888;
+    margin-left: 5px;
+}
+
+.previous-price {
+    font-size: 12px;
+    color: #555;
+    margin-top: 5px;
+}
+
+.sale-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #000;
+    color: #fff;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 3px;
+}
+
+.product-container {
+    position: relative;
+}
+.product-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.product-container img.default-image {
+  display: block;
+  transition: opacity 0.5s ease;
+}
+
+.product-container img.hover-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.product-container:hover img.default-image {
+  opacity: 0;
+}
+
+.product-container:hover img.hover-image {
+  opacity: 1;
+}
+
+/* Fullscreen Video Container */
+.fullscreen-video-container {
+    position: relative;
+    width: 100%;
+    height: 100vh; /* Full viewport height */
+    overflow: hidden;
+}
+
+/* Fullscreen Video */
+.fullscreen-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1; /* Place video behind content */
+}
+
+/* Button Container */
+.button-container {
+    position: absolute;
+    bottom: 20px; /* Distance from the bottom of the viewport */
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    z-index: 1;
+}
+
+/* Discover Button */
+.discover-button {
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 15px 30px;
+    font-size: 16px;
+    text-transform: uppercase;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.discover-button:hover {
+    background-color: black;
+    color: white;
+}
+
+/* Fullscreen Image Container */
+.fullscreen-image-container {
+    position: relative;
+    width: 100%;
+    height: 100vh; /* Full viewport height */
+    overflow: hidden;
+}
+
+/* Fullscreen Image */
+.fullscreen-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image covers the entire area */
+    z-index: -1;
+}
+
+/* Content Overlay */
+.content-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    z-index: 1;
+}
+
+/* Subtitle Text */
+.subtitle {
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    color: rgba(255, 255, 255, 0.8); /* Slightly transparent white */
+}
+
+/* Main Title */
+.main-title {
+    font-size: 60px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 0 0 20px;
+}
+
+/* Discover Button */
+.discover-button {
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 15px 30px;
+    font-size: 16px;
+    text-transform: uppercase;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.discover-button:hover {
+    background-color: black;
+    color: white;
+}
+
+ .kappa-section {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    height: 800px;
+    gap: 10px;
+margin-bottom:40px;
+}
+.kappa-card {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+}
+.kappa-image {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+.kappa-authentic {
+    background-image: url('kappaauthnetic.jpg');
+}
+.kappa-sport {
+    background-image: url('kappasport.jpg');
+}
+.kappa-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+.kappa-overlay h1 {
+    font-size: 45px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.shop-by-sport-heading {
+    text-align: left;
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 50px;
+}
+
+
+/* Sports Section Styles */
+.sports-section {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 0 10px;
+}
+
+.sports-card {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    height: 650px; /* Adjust height of images */
+}
+
+.sports-image {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.sports-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+.sports-overlay h1 {
+    font-size: 45px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.shop-button {
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.shop-button:hover {
+    background-color: black;
+    color: white;
+}
+
+/* Content Section */
+.content-section {
+  padding: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.content-container {
+  display: flex;
+  max-width: 1200px;
+  gap: 30px;
+}
+
+.content-image {
+  max-width: 50%;
+  height: auto;
+}
+
+.content-text {
+  max-width: 50%;
+}
+
+.content-text h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.content-text p {
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+/* Footer Styling */
+.footer {
+  background-color: #f9f9f9;
+  color: #333;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-column {
+  flex: 1 1 200px;
+  min-width: 200px;
+}
+
+.footer-column h3 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-column ul li a:hover {
+  text-decoration: underline;
+}
+
+
+.newsletter-form {
+  display: flex;
+  flex-direction: row;
+  margin-top: 10px;
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px 0 0 4px;
+}
+
+.newsletter-form button {
+  padding: 8px 16px;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+}
+
+.newsletter-form button:hover {
+  background-color: #444;
+}
+
+.footer-social {
+  margin-top: 15px;
+}
+
+.footer-social a {
+  margin-right: 10px;
+  font-size: 18px;
+  color: #333;
+  text-decoration: none;
+}
+
+.footer-social a:hover {
+  color: #0073e6;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 12px;
+  color: #666;
+}
+
+.payment-icons img {
+  height: 20px;
+  margin: 0 5px;
+text-align: center
+  vertical-align: middle;
+} 
